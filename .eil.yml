@@ -1,14 +1,13 @@
 ---
 name: mcp4725
 description: Driver for 12-bit DAC MCP4725
-version: 1.0.8
+version: 1.0.9
 groups:
   - adc-dac
 code_owners: UncleRus
 depends:
   - i2cdev
   - log
-  - esp_idf_lib_helpers
 thread_safe: yes
 license: BSD-3-Clause
 copyrights:
