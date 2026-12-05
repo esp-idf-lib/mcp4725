@@ -142,12 +142,14 @@ Example
 
 ``examples/default`` wakes the chip if it powers up in a power-down mode, stores
 the maximum output in the EEPROM, then ramps the output from 0 to ``VDD`` in
-0.1 V steps every 100 ms::
+0.1 V steps every 100 ms:
 
-    Set default DAC output value to MAX...
-    Now let's generate the sawtooth wave in slow manner
-    Vout: 0.10
-    Vout: 0.20
+.. code-block:: none
+
+   Set default DAC output value to MAX...
+   Now let's generate the sawtooth wave in slow manner
+   Vout: 0.10
+   Vout: 0.20
 
 API Reference
 -------------
